@@ -1,16 +1,19 @@
-class Student2 {
+class Student2
+{
     String name;
-    int rollNo;
+    int roll;
 
-    void display() {
-        System.out.println("Name: " + name);
-        System.out.println("Roll No: " + rollNo);
+    void display()
+    {
+        System.out.println("Name: "+name);
+        System.out.println("Roll: "+roll);
     }
 
-    public static void main(String[] args) {
-        Student2 s = new Student2();
-        s.name = "Pranav";
-        s.rollNo = 101;
+    public static void main(String args[])
+    {
+        Student2 s=new Student2();
+        s.name="Aman";
+        s.roll=102;
         s.display();
     }
 }
