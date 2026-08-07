@@ -1,19 +1,22 @@
-public class Employee {
-    String name;
+class Employee {
     int id;
+    String name;
+    double salary;
+
+    Employee(int id, String name, double salary) {
+        this.id = id;
+        this.name = name;
+        this.salary = salary;
+    }
+
     void display() {
-        System.out.println("Name: " + name);
-        System.out.println("id:" + id);
+        System.out.println("Employee ID : " + id);
+        System.out.println("Employee Name : " + name);
+        System.out.println("Salary : " + salary);
     }
+
     public static void main(String[] args) {
-        Employee e1 = new Employee();
-        Employee e2 = new Employee();
-        e1.name = "ram";
-        e1.id = 10;
-        e2.name = "sai";
-        e2.id = 10;
-        e1.display();
-        e2.display();
+        Employee e = new Employee(101, "sai", 45000);
+        e.display();
     }
-} 
-    
+}
